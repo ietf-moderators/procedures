@@ -4,6 +4,9 @@ This directory contains the documents produced by the IETF Moderator Team.
 
 - [procedures.md](procedures.md): the moderation procedures that forum administrators and the
   moderator team follow when handling disruptive participation in IETF forums
+- [principles.md](principles.md): the principles that decision-makers follow when deciding whether
+  conduct is an incident and when choosing a remedy
+- [templates.md](templates.md): templates for the messages administrators send under the procedures
 - [scope.md](scope.md): which forums the procedures apply to, kept up to date by the moderator team
 - [newcomer-rejection-message.txt](newcomer-rejection-message.txt): the standard reply sent when a
   message from someone not subscribed to a list is not delivered
@@ -39,7 +42,7 @@ The IESG announced the appointment of the first moderator team on 3 July 2026:
 ## Contact
 
 The moderator team can be contacted at ietf-moderators@ietf.org, to report disruption, to ask for an
-incident to be rescinded or a sanction reduced, or with any question about these procedures.
+incident to be rescinded or a remedy reduced, or with any question about these procedures.
 
 Community discussion of moderation policies and practices takes place on
 [mod-discuss@ietf.org](https://mailarchive.ietf.org/arch/browse/mod-discuss/), which the IESG has

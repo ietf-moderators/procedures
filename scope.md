@@ -6,7 +6,7 @@ The moderator team keeps it up to date. Where a forum is not listed, ask the mod
 ## In scope
 
 - All public mailing lists `@ietf.org`, except those listed as out of scope below
-- Zulip chat streams and meeting chat for IETF working groups and other IETF sessions
+- Zulip chat channels and meeting chat for IETF working groups and other IETF sessions
 - GitHub repositories, wikis, issue trackers, shared notes and similar tools owned by the IETF
 
 ## Out of scope
